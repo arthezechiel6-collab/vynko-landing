@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Vynko — Savez-vous exactement combien votre livreur vous doit ce soir ?</title>
-  <meta name="description" content="Logiciel de gestion des livraisons et de la caisse pour les boutiques en ligne à Abidjan qui travaillent avec leurs propres livreurs. Lien WhatsApp sans appli pour le livreur. 7 jours gratuits." />
+  <title>Vynko — Pubs Meta par Wave & Gestion des Livraisons à Abidjan</title>
+  <meta name="description" content="L'application tout-en-un des boutiques en ligne à Abidjan : lancez de vraies campagnes Meta (Facebook & Instagram) par Wave ou Orange Money sans carte bancaire, et suivez vos livreurs et votre caisse en direct. 7 jours gratuits." />
   <meta name="theme-color" content="#5B00D6" />
 
   <!-- Open Graph (aperçu propre sur Facebook & WhatsApp) -->
@@ -12,8 +12,8 @@
   <meta property="og:url" content="https://go.vynko.africa/" />
   <meta property="og:site_name" content="Vynko" />
   <meta property="og:locale" content="fr_FR" />
-  <meta property="og:title" content="Vynko — Savez-vous exactement combien votre livreur vous doit ce soir ?" />
-  <meta property="og:description" content="Envoyez votre tournée via un simple lien WhatsApp (zéro appli pour le livreur), suivez chaque colis en direct et obtenez votre caisse calculée automatiquement." />
+  <meta property="og:title" content="Vynko — Lancez vos pubs Meta par Wave & gérez vos livraisons" />
+  <meta property="og:description" content="Vraies campagnes Meta (Photo & Reels) sans carte bancaire dès 5 000 F par Wave/OM + suivi de vos propres livreurs et calcul automatique de caisse. 7 jours gratuits." />
   <meta property="og:image" content="https://vynko.africa/icons/Icon-512.png?v=2" />
 
   <!-- Meta Pixel Code (ID : 1202355169026093) -->
@@ -43,7 +43,7 @@
       --vynko-soft: #F3EEFF;
       --vynko-border: #DFD2FF;
 
-      --bg-page: #F8F7FC;
+      --bg-page: #F6F5FA;
       --bg-card: #FFFFFF;
       --text-main: #111827;
       --text-muted: #4B5563;
@@ -63,10 +63,10 @@
       --red-soft: #FEF2F2;
       --red-border: #FECACA;
 
-      --radius: 16px;
-      --shadow-sm: 0 2px 8px rgba(46, 2, 109, 0.05);
-      --shadow-md: 0 12px 28px rgba(46, 2, 109, 0.10);
-      --shadow-cta: 0 10px 24px rgba(91, 0, 214, 0.30);
+      --radius: 20px;
+      --shadow-sm: 0 4px 14px rgba(46, 2, 109, 0.05);
+      --shadow-md: 0 14px 32px rgba(46, 2, 109, 0.10);
+      --shadow-cta: 0 12px 26px rgba(91, 0, 214, 0.30);
     }
 
     *, *::before, *::after {
@@ -101,7 +101,7 @@
 
     .container {
       width: 100%;
-      max-width: 960px;
+      max-width: 980px;
       margin: 0 auto;
       padding: 0 16px;
     }
@@ -114,8 +114,8 @@
       top: 0;
       z-index: 50;
       background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
       border-bottom: 1px solid var(--border-light);
     }
 
@@ -123,29 +123,40 @@
       display: flex;
       align-items: center;
       justify-content: space-between;
-      height: 58px;
+      height: 60px;
       gap: 10px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-      gap: 8px;
+      gap: 9px;
       font-weight: 900;
-      font-size: 1.15rem;
-      letter-spacing: -0.02em;
+      font-size: 1.18rem;
+      letter-spacing: -0.025em;
       color: var(--vynko-deep);
     }
 
     .brand-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
       background: linear-gradient(135deg, var(--vynko-deep), var(--vynko-primary) 55%, var(--vynko-bright));
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      box-shadow: 0 4px 10px rgba(91, 0, 214, 0.25);
+      box-shadow: 0 4px 12px rgba(91, 0, 214, 0.28);
+      flex-shrink: 0;
+    }
+
+    .brand-tag {
+      display: none;
+      font-size: 0.7rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--text-muted);
+      margin-left: 2px;
     }
 
     .topbar-right {
@@ -156,7 +167,7 @@
 
     .nav-badge {
       display: none;
-      padding: 4px 10px;
+      padding: 5px 11px;
       border-radius: 999px;
       background: var(--emerald-soft);
       border: 1px solid var(--emerald-border);
@@ -170,7 +181,7 @@
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 8px 15px;
+      padding: 9px 16px;
       border-radius: 999px;
       background: var(--vynko-primary);
       color: #FFFFFF;
@@ -192,12 +203,12 @@
        2. SECTION HERO
        ========================================================================= */
     .hero {
-      padding: 28px 0 40px;
-      background: radial-gradient(circle at 50% 0%, #EFE8FF 0%, var(--bg-page) 70%);
+      padding: 30px 0 44px;
+      background: radial-gradient(circle at 50% 0%, #EDE5FF 0%, var(--bg-page) 70%);
     }
 
     .hero-inner {
-      max-width: 690px;
+      max-width: 740px;
       margin: 0 auto;
       text-align: center;
     }
@@ -208,18 +219,18 @@
       gap: 7px;
       padding: 6px 14px;
       border-radius: 999px;
-      background: var(--amber-soft);
-      border: 1px solid var(--amber-border);
-      color: var(--amber-text);
-      font-size: 0.79rem;
+      background: var(--vynko-soft);
+      border: 1px solid var(--vynko-border);
+      color: var(--vynko-primary);
+      font-size: 0.78rem;
       font-weight: 800;
       margin-bottom: 16px;
     }
 
     .hero h1 {
-      font-size: clamp(1.75rem, 6vw, 2.75rem);
+      font-size: clamp(1.8rem, 6vw, 2.85rem);
       font-weight: 900;
-      line-height: 1.14;
+      line-height: 1.12;
       letter-spacing: -0.03em;
       color: var(--vynko-deep);
       margin-bottom: 14px;
@@ -232,12 +243,42 @@
     .hero-sub {
       font-size: clamp(0.97rem, 2.7vw, 1.1rem);
       color: var(--text-muted);
-      margin-bottom: 24px;
+      margin-bottom: 22px;
       line-height: 1.55;
     }
 
     .hero-sub strong {
       color: var(--text-main);
+    }
+
+    .hero-pillars {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+
+    .pillar-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 13px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      border: 1px solid var(--border-light);
+      font-size: 0.81rem;
+      font-weight: 700;
+      color: var(--text-main);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pillar-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--emerald);
+      flex-shrink: 0;
     }
 
     .cta-stack {
@@ -253,9 +294,9 @@
       justify-content: center;
       gap: 9px;
       width: 100%;
-      max-width: 380px;
+      max-width: 390px;
       padding: 16px 22px;
-      border-radius: 14px;
+      border-radius: 16px;
       background: linear-gradient(135deg, var(--vynko-deep), var(--vynko-primary) 50%, var(--vynko-bright));
       color: #FFFFFF;
       font-size: 1.04rem;
@@ -286,8 +327,8 @@
       gap: 7px;
       margin-top: 6px;
       padding: 9px 14px;
-      border-radius: 10px;
-      font-size: 0.86rem;
+      border-radius: 12px;
+      font-size: 0.85rem;
       font-weight: 700;
       color: var(--emerald-dark);
       transition: background 0.15s ease;
@@ -301,7 +342,7 @@
        SECTIONS COMMUNES
        ========================================================================= */
     .section {
-      padding: 42px 0;
+      padding: 46px 0;
     }
 
     .section-white {
@@ -312,8 +353,8 @@
 
     .section-head {
       text-align: center;
-      max-width: 600px;
-      margin: 0 auto 24px;
+      max-width: 630px;
+      margin: 0 auto 26px;
     }
 
     .section-kicker {
@@ -326,7 +367,7 @@
     }
 
     .section-head h2 {
-      font-size: clamp(1.35rem, 4.5vw, 1.9rem);
+      font-size: clamp(1.38rem, 4.5vw, 1.95rem);
       font-weight: 900;
       letter-spacing: -0.025em;
       color: var(--vynko-deep);
@@ -340,15 +381,51 @@
     }
 
     /* =========================================================================
-       3. MINI-DÉMO INTERACTIVE
+       3. MINI-DÉMO INTERACTIVE À 2 ONGLETS (PUBS META + LIVRAISONS)
        ========================================================================= */
+    .demo-tabs {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 6px;
+      max-width: 440px;
+      margin: 0 auto 16px;
+      padding: 5px;
+      background: #EFEBF9;
+      border-radius: 16px;
+    }
+
+    .demo-tab-btn {
+      padding: 10px 12px;
+      border: none;
+      border-radius: 12px;
+      background: transparent;
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 800;
+      transition: all 0.16s ease;
+    }
+
+    .demo-tab-btn.active {
+      background: #FFFFFF;
+      color: var(--vynko-primary);
+      box-shadow: 0 4px 12px rgba(46, 2, 109, 0.10);
+    }
+
+    .demo-panel {
+      display: none;
+    }
+
+    .demo-panel.active {
+      display: block;
+    }
+
     .demo-card {
       max-width: 440px;
       margin: 0 auto;
       background: var(--bg-card);
       border: 1px solid var(--vynko-border);
-      border-radius: 22px;
-      padding: 16px;
+      border-radius: 26px;
+      padding: 18px;
       box-shadow: var(--shadow-md);
     }
 
@@ -357,7 +434,7 @@
       align-items: center;
       justify-content: space-between;
       padding-bottom: 12px;
-      margin-bottom: 12px;
+      margin-bottom: 14px;
       border-bottom: 1px solid var(--border-light);
     }
 
@@ -391,10 +468,230 @@
       background: var(--emerald);
     }
 
+    /* Styles onglet 1 : Simulateur Pub Meta */
+    .ad-packs {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .ad-pack-btn {
+      padding: 10px 6px;
+      border-radius: 14px;
+      border: 1.5px solid var(--border-light);
+      background: var(--bg-page);
+      text-align: center;
+      transition: all 0.15s ease;
+    }
+
+    .ad-pack-btn strong {
+      display: block;
+      font-size: 0.86rem;
+      color: var(--text-main);
+    }
+
+    .ad-pack-btn span {
+      display: block;
+      font-size: 0.72rem;
+      color: var(--text-muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+
+    .ad-pack-btn.active {
+      background: linear-gradient(135deg, var(--vynko-deep), var(--vynko-primary) 55%, var(--vynko-bright));
+      border-color: transparent;
+      box-shadow: 0 8px 18px rgba(91, 0, 214, 0.25);
+    }
+
+    .ad-pack-btn.active strong,
+    .ad-pack-btn.active span {
+      color: #FFFFFF;
+    }
+
+    .page-switch {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+
+    .page-opt-btn {
+      padding: 9px 10px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border-light);
+      background: #FFFFFF;
+      text-align: left;
+      transition: all 0.15s ease;
+    }
+
+    .page-opt-btn strong {
+      display: block;
+      font-size: 0.79rem;
+      color: var(--text-main);
+    }
+
+    .page-opt-btn span {
+      display: block;
+      font-size: 0.69rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    .page-opt-btn.active {
+      background: var(--vynko-soft);
+      border-color: var(--vynko-primary);
+    }
+
+    .page-opt-btn.active strong {
+      color: var(--vynko-primary);
+    }
+
+    .ad-mockup {
+      border-radius: 18px;
+      border: 1px solid var(--border-light);
+      overflow: hidden;
+      background: #FFFFFF;
+    }
+
+    .ad-mock-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 12px;
+    }
+
+    .ad-mock-author {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .ad-mock-avatar {
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, var(--vynko-deep), var(--vynko-bright));
+      color: #FFFFFF;
+      font-size: 0.74rem;
+      font-weight: 900;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .ad-mock-name {
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--text-main);
+      line-height: 1.2;
+    }
+
+    .ad-mock-spons {
+      font-size: 0.7rem;
+      color: var(--text-muted);
+    }
+
+    .ad-mock-visual {
+      position: relative;
+      height: 165px;
+      padding: 12px;
+      background: linear-gradient(135deg, #1E0B4B 0%, #4C1D95 52%, #7C3AED 100%);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      color: #FFFFFF;
+    }
+
+    .ad-mock-badges {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .ad-pill-purple {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.2);
+      font-size: 0.68rem;
+      font-weight: 900;
+      letter-spacing: 0.04em;
+    }
+
+    .ad-pill-price {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #FFFFFF;
+      color: var(--vynko-primary);
+      font-size: 0.74rem;
+      font-weight: 900;
+    }
+
+    .ad-mock-headline {
+      font-size: 1.05rem;
+      font-weight: 900;
+      line-height: 1.2;
+    }
+
+    .ad-mock-sub {
+      font-size: 0.74rem;
+      opacity: 0.9;
+      margin-top: 3px;
+    }
+
+    .ad-mock-footer {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 10px 12px;
+      background: var(--bg-page);
+    }
+
+    .ad-mock-meta {
+      font-size: 0.74rem;
+      color: var(--text-muted);
+      font-weight: 700;
+    }
+
+    .ad-mock-meta strong {
+      display: block;
+      color: var(--text-main);
+      font-size: 0.8rem;
+    }
+
+    .ad-wa-chip {
+      padding: 7px 11px;
+      border-radius: 10px;
+      background: #16A34A;
+      color: #FFFFFF;
+      font-size: 0.75rem;
+      font-weight: 800;
+      white-space: nowrap;
+    }
+
+    .ad-summary-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 12px;
+      padding: 10px 12px;
+      border-radius: 14px;
+      background: var(--emerald-soft);
+      border: 1px solid var(--emerald-border);
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: var(--emerald-dark);
+    }
+
+    /* Styles onglet 2 : Simulateur Caisse Livreur */
     .caisse-box {
       background: linear-gradient(135deg, var(--vynko-deep), var(--vynko-primary) 55%, var(--vynko-bright));
       color: #FFFFFF;
-      border-radius: 16px;
+      border-radius: 18px;
       padding: 16px;
       margin-bottom: 14px;
       transition: transform 0.16s ease;
@@ -549,7 +846,80 @@
     }
 
     /* =========================================================================
-       4. COMMENT ÇA MARCHE EN 3 ÉTAPES
+       4. COMPARATIF BOOST VS VRAIE CAMPAGNE META
+       ========================================================================= */
+    .compare-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .compare-card {
+      border-radius: var(--radius);
+      padding: 22px;
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .compare-card.bad {
+      background: #FFF9F9;
+      border-color: var(--red-border);
+    }
+
+    .compare-card.good {
+      background: linear-gradient(180deg, #FFFFFF 0%, #F7F3FF 100%);
+      border-color: var(--vynko-primary);
+      box-shadow: var(--shadow-md);
+    }
+
+    .compare-badge {
+      display: inline-block;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.72rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 10px;
+    }
+
+    .compare-card.bad .compare-badge {
+      background: var(--red-soft);
+      color: var(--red);
+    }
+
+    .compare-card.good .compare-badge {
+      background: var(--vynko-soft);
+      color: var(--vynko-primary);
+    }
+
+    .compare-card h3 {
+      font-size: 1.08rem;
+      font-weight: 900;
+      color: var(--vynko-deep);
+      margin-bottom: 12px;
+    }
+
+    .compare-list {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+      font-size: 0.9rem;
+      color: var(--text-main);
+    }
+
+    .compare-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+
+    /* =========================================================================
+       5. COMMENT ÇA MARCHE (TOUT-EN-UN : VENDRE + LIVRER)
        ========================================================================= */
     .grid-3 {
       display: grid;
@@ -561,14 +931,14 @@
       background: var(--bg-card);
       border: 1px solid var(--border-light);
       border-radius: var(--radius);
-      padding: 20px;
+      padding: 22px;
       box-shadow: var(--shadow-sm);
     }
 
     .step-num {
-      width: 34px;
-      height: 34px;
-      border-radius: 10px;
+      width: 36px;
+      height: 36px;
+      border-radius: 12px;
       background: var(--vynko-soft);
       color: var(--vynko-primary);
       font-weight: 900;
@@ -592,13 +962,82 @@
     }
 
     /* =========================================================================
-       5. ENCART ANTI-CONFUSION (OUI / NON)
+       6. TARIFS CLAIRS : ABONNEMENT VS WALLET PUB
+       ========================================================================= */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .price-card {
+      background: var(--bg-card);
+      border: 1.5px solid var(--border-light);
+      border-radius: var(--radius);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .price-card.featured {
+      border-color: var(--vynko-primary);
+      background: linear-gradient(180deg, #FFFFFF 0%, #F8F5FF 100%);
+    }
+
+    .price-kicker {
+      font-size: 0.74rem;
+      font-weight: 900;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--vynko-primary);
+      margin-bottom: 6px;
+    }
+
+    .price-card h3 {
+      font-size: 1.15rem;
+      font-weight: 900;
+      color: var(--vynko-deep);
+      margin-bottom: 6px;
+    }
+
+    .price-big {
+      font-size: 1.55rem;
+      font-weight: 900;
+      color: var(--text-main);
+      margin: 8px 0;
+    }
+
+    .price-big small {
+      font-size: 0.84rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+
+    .price-desc {
+      font-size: 0.89rem;
+      color: var(--text-muted);
+      margin-bottom: 12px;
+    }
+
+    .price-points {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+      gap: 7px;
+      font-size: 0.87rem;
+      color: var(--text-main);
+      font-weight: 600;
+    }
+
+    /* =========================================================================
+       7. ENCART ANTI-CONFUSION (OUI / NON)
        ========================================================================= */
     .clarify-grid {
       display: grid;
       grid-template-columns: 1fr;
       gap: 14px;
-      max-width: 780px;
+      max-width: 820px;
       margin: 0 auto;
     }
 
@@ -642,10 +1081,10 @@
     }
 
     /* =========================================================================
-       6. FAQ ACCORDÉON NATIF
+       8. FAQ ACCORDÉON NATIF
        ========================================================================= */
     .faq-list {
-      max-width: 680px;
+      max-width: 720px;
       margin: 0 auto;
       display: flex;
       flex-direction: column;
@@ -655,7 +1094,7 @@
     .faq-item {
       background: var(--bg-card);
       border: 1px solid var(--border-light);
-      border-radius: 14px;
+      border-radius: 16px;
       overflow: hidden;
     }
 
@@ -694,17 +1133,17 @@
     }
 
     /* =========================================================================
-       7. BANDEAU CTA FINAL + WHATSAPP SECOURS
+       9. BANDEAU CTA FINAL + WHATSAPP SECOURS
        ========================================================================= */
     .final-cta {
       background: linear-gradient(135deg, var(--vynko-deep), var(--vynko-primary) 55%, var(--vynko-bright));
       color: #FFFFFF;
-      padding: 46px 0;
+      padding: 50px 0;
       text-align: center;
     }
 
     .final-cta h2 {
-      font-size: clamp(1.45rem, 5vw, 2.05rem);
+      font-size: clamp(1.45rem, 5vw, 2.1rem);
       font-weight: 900;
       letter-spacing: -0.025em;
       margin-bottom: 10px;
@@ -714,7 +1153,7 @@
     .final-cta p {
       font-size: 0.96rem;
       opacity: 0.92;
-      max-width: 520px;
+      max-width: 540px;
       margin: 0 auto 22px;
     }
 
@@ -724,9 +1163,9 @@
       justify-content: center;
       gap: 8px;
       width: 100%;
-      max-width: 360px;
-      padding: 15px 22px;
-      border-radius: 14px;
+      max-width: 370px;
+      padding: 16px 22px;
+      border-radius: 16px;
       background: #FFFFFF;
       color: var(--vynko-deep);
       font-size: 1.02rem;
@@ -763,12 +1202,12 @@
     }
 
     /* =========================================================================
-       8. FOOTER PROPRE
+       10. FOOTER PROPRE
        ========================================================================= */
     .footer {
       background: var(--bg-card);
       border-top: 1px solid var(--border-light);
-      padding: 24px 0 32px;
+      padding: 26px 0 34px;
       text-align: center;
       font-size: 0.84rem;
       color: var(--text-muted);
@@ -789,19 +1228,22 @@
     /* =========================================================================
        RESPONSIVE TABLETTE & DESKTOP
        ========================================================================= */
-    @media (min-width: 420px) {
+    @media (min-width: 460px) {
       .nav-badge {
         display: inline-flex;
+      }
+      .brand-tag {
+        display: inline;
       }
     }
 
     @media (min-width: 720px) {
       .hero {
-        padding: 46px 0 56px;
+        padding: 48px 0 60px;
       }
 
       .section {
-        padding: 58px 0;
+        padding: 60px 0;
       }
 
       .grid-3 {
@@ -809,6 +1251,8 @@
         gap: 18px;
       }
 
+      .compare-grid,
+      .pricing-grid,
       .clarify-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 18px;
@@ -827,13 +1271,15 @@
        ======================================================================= -->
   <header class="topbar">
     <div class="container topbar-inner">
-      <a href="#" class="brand" aria-label="Vynko">
+      <a href="#" class="brand" aria-label="Vynko — Pubs et Logistique">
         <span class="brand-icon" aria-hidden="true">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M4 5l8 14L20 5" />
+          <svg width="20" height="20" viewBox="0 0 64 64" fill="none">
+            <path d="M6 42 C22 30, 44 30, 58 44" stroke="rgba(255,255,255,0.28)" stroke-width="2.5" fill="none"/>
+            <path d="M13 20 L25 20 L32 36 L44 17 L39 17 L53 12 L48 26 L46 21 L34 48 C32.5 51, 29.5 51, 28 48 Z" fill="#FFFFFF"/>
           </svg>
         </span>
         <span>Vynko</span>
+        <span class="brand-tag">Pubs & Logistique</span>
       </a>
 
       <div class="topbar-right">
@@ -846,24 +1292,25 @@
   <main>
 
     <!-- =====================================================================
-         2. SECTION HERO
+         2. SECTION HERO — TOUT-EN-UN (PUBS META + LIVRAISONS)
          ===================================================================== -->
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-badge" role="note">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#D97706" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <circle cx="12" cy="12" r="10"></circle>
-            <line x1="12" y1="8" x2="12" y2="12"></line>
-            <line x1="12" y1="16" x2="12.01" y2="16"></line>
-          </svg>
-          <span>Logiciel de gestion • Pas une agence de livraison</span>
+          <span>🚀 L'application tout-en-un des boutiques en ligne à Abidjan</span>
         </div>
 
-        <h1>Savez-vous exactement combien votre livreur vous doit <span>ce soir</span> ?</h1>
+        <h1>Lancez vos <span>campagnes Meta par Wave</span> et maîtrisez vos livraisons</h1>
 
         <p class="hero-sub">
-          Pour les boutiques en ligne à Abidjan qui travaillent avec <strong>leurs propres livreurs</strong>. Envoyez votre tournée via un simple lien WhatsApp (zéro appli à installer pour le livreur), suivez chaque colis en direct et obtenez votre caisse calculée automatiquement.
+          Plus besoin de carte bancaire ni de payer un prestataire cher pour vos pubs. <strong>Vynko</strong> combine un <strong>Studio Pub IA</strong> (Photo & Reels Meta dès 5 000 F par Wave/OM) et le <strong>suivi en direct de vos propres livreurs</strong> avec calcul automatique de caisse.
         </p>
+
+        <div class="hero-pillars">
+          <span class="pillar-pill"><span class="pillar-dot"></span>Vraies campagnes Meta (0 carte Visa)</span>
+          <span class="pillar-pill"><span class="pillar-dot"></span>Studio IA Photo & Reels en 2 min</span>
+          <span class="pillar-pill"><span class="pillar-dot"></span>Lien livreur WhatsApp + caisse exacte</span>
+        </div>
 
         <div class="cta-stack">
           <a href="https://vynko.africa" class="btn-primary js-app-cta">
@@ -874,7 +1321,7 @@
             </svg>
           </a>
 
-          <p class="cta-micro">Sans carte bancaire • Prêt en 30 secondes</p>
+          <p class="cta-micro">Sans carte bancaire • Prêt en 30 secondes • Payez par Wave ou Orange Money</p>
 
           <a href="https://wa.me/2250502181803" class="wa-inline js-wa-link" target="_blank" rel="noopener noreferrer">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -887,129 +1334,295 @@
     </section>
 
     <!-- =====================================================================
-         3. MINI-DÉMO INTERACTIVE
+         3. MINI-DÉMO INTERACTIVE À 2 ONGLETS
          ===================================================================== -->
     <section class="section section-white" id="demo">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Démo en direct</div>
-          <h2>Voyez comment la caisse se calcule toute seule</h2>
-          <p>Simulez le clic de votre livreur sur son lien WhatsApp (<strong>Livré</strong>, <strong>En cours</strong> ou <strong>Annulé</strong>).</p>
+          <div class="section-kicker">Démo interactive</div>
+          <h2>Testez les 2 moteurs de Vynko en direct</h2>
+          <p>Basculez entre le <strong>Studio Pub Meta IA</strong> et le <strong>Suivi Livraisons & Caisse</strong>.</p>
         </div>
 
-        <div class="demo-card" aria-label="Simulation d'une tournée Vynko à Abidjan">
-          <div class="demo-top">
-            <div>
-              <div class="demo-title">Tournée du jour • Livreur Moussa</div>
-              <div class="demo-sub">Abidjan • 3 colis</div>
-            </div>
-            <span class="live-pill">
-              <span class="live-dot" aria-hidden="true"></span>
-              En direct
-            </span>
-          </div>
+        <div class="demo-tabs" role="tablist" aria-label="Choisir une démo">
+          <button type="button" class="demo-tab-btn active" role="tab" aria-selected="true" data-tab="ads">
+            ⚡ Studio Pub Meta
+          </button>
+          <button type="button" class="demo-tab-btn" role="tab" aria-selected="false" data-tab="delivery">
+            🛵 Livraisons & Caisse
+          </button>
+        </div>
 
-          <div class="caisse-box" id="caisse-box">
-            <div class="caisse-label">Caisse à récupérer ce soir (FCFA)</div>
-            <div class="caisse-amount" id="caisse-amount">15 000 FCFA</div>
-            <div class="progress-meta">
-              <span id="caisse-count">1/3 colis livrés</span>
-              <span id="caisse-percent">33 %</span>
+        <!-- ONGLET 1 : STUDIO PUB META -->
+        <div class="demo-panel active" id="panel-ads">
+          <div class="demo-card" aria-label="Simulation d'une campagne Meta sur Vynko">
+            <div class="demo-top">
+              <div>
+                <div class="demo-title">Studio Pub IA • Abidjan</div>
+                <div class="demo-sub">Facebook & Instagram → WhatsApp</div>
+              </div>
+              <span class="live-pill">
+                <span class="live-dot" aria-hidden="true"></span>
+                Wave / OM
+              </span>
             </div>
-            <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33" id="caisse-progress-bar">
-              <div class="progress-fill" id="caisse-progress-fill"></div>
-            </div>
-          </div>
 
-          <div class="parcel-list" id="parcel-list">
-            <!-- Colis 1 -->
-            <div class="parcel-item status-delivered" data-index="0">
-              <div class="parcel-head">
-                <div>
-                  <div class="parcel-client">Awa K.</div>
-                  <div class="parcel-zone">Cocody Angré</div>
+            <div class="ad-packs" id="ad-packs">
+              <button type="button" class="ad-pack-btn active" data-budget="5 000 FCFA" data-days="2 jours" data-reach="~1 800 à 3 200 pers.">
+                <strong>5 000 F</strong>
+                <span>2 jours</span>
+              </button>
+              <button type="button" class="ad-pack-btn" data-budget="10 000 FCFA" data-days="3 jours" data-reach="~4 000 à 7 500 pers.">
+                <strong>10 000 F</strong>
+                <span>3 jours</span>
+              </button>
+              <button type="button" class="ad-pack-btn" data-budget="20 000 FCFA" data-days="5 jours" data-reach="~8 500 à 15 000 pers.">
+                <strong>20 000 F</strong>
+                <span>5 jours</span>
+              </button>
+            </div>
+
+            <div class="page-switch" id="page-switch">
+              <button type="button" class="page-opt-btn active" data-page-name="Vynko Deals" data-page-initials="VD" data-page-note="Lancement immédiat • Clients vers votre WhatsApp">
+                <strong>⚡ Vynko Deals</strong>
+                <span>Démarrage immédiat</span>
+              </button>
+              <button type="button" class="page-opt-btn" data-page-name="Chic Mode Abidjan" data-page-initials="CM" data-page-note="Votre propre Page • Validation unique sans mot de passe">
+                <strong>🏪 Ma Page FB</strong>
+                <span>Nom de votre boutique</span>
+              </button>
+            </div>
+
+            <div class="ad-mockup">
+              <div class="ad-mock-head">
+                <div class="ad-mock-author">
+                  <div class="ad-mock-avatar" id="mock-avatar">VD</div>
+                  <div>
+                    <div class="ad-mock-name" id="mock-page-name">Vynko Deals</div>
+                    <div class="ad-mock-spons">Sponsorisé • Abidjan</div>
+                  </div>
                 </div>
-                <div class="parcel-price">15 000 FCFA</div>
+                <span class="ad-pill-purple" style="background: var(--vynko-soft); color: var(--vynko-primary);">IA PRÊTE</span>
               </div>
-              <div class="parcel-btns">
-                <button type="button" class="btn-state active" data-state="delivered">✓ Livré</button>
-                <button type="button" class="btn-state" data-state="pending">• En cours</button>
-                <button type="button" class="btn-state" data-state="cancelled">✕ Annulé</button>
+
+              <div class="ad-mock-visual">
+                <div class="ad-mock-badges">
+                  <span class="ad-pill-purple">NOUVELLE COLLECTION</span>
+                  <span class="ad-pill-price">15 000 FCFA</span>
+                </div>
+                <div>
+                  <div class="ad-mock-headline">Robe Pagne Chic • Livraison rapide à Abidjan</div>
+                  <div class="ad-mock-sub">Audience IA : Femmes 20–45 ans • Abidjan</div>
+                </div>
+              </div>
+
+              <div class="ad-mock-footer">
+                <div class="ad-mock-meta">
+                  <strong id="mock-pack-info">Pack 5 000 FCFA • 2 jours</strong>
+                  <span id="mock-reach">Portée estimée : ~1 800 à 3 200 pers.</span>
+                </div>
+                <span class="ad-wa-chip">WhatsApp</span>
               </div>
             </div>
 
-            <!-- Colis 2 -->
-            <div class="parcel-item" data-index="1">
-              <div class="parcel-head">
-                <div>
-                  <div class="parcel-client">Jean-Marc B.</div>
-                  <div class="parcel-zone">Marcory Zone 4</div>
-                </div>
-                <div class="parcel-price">22 500 FCFA</div>
-              </div>
-              <div class="parcel-btns">
-                <button type="button" class="btn-state" data-state="delivered">✓ Livré</button>
-                <button type="button" class="btn-state active" data-state="pending">• En cours</button>
-                <button type="button" class="btn-state" data-state="cancelled">✕ Annulé</button>
-              </div>
+            <div class="ad-summary-bar">
+              <span id="mock-page-note">Lancement immédiat • Clients vers votre WhatsApp</span>
             </div>
 
-            <!-- Colis 3 -->
-            <div class="parcel-item" data-index="2">
-              <div class="parcel-head">
-                <div>
-                  <div class="parcel-client">Fatou D.</div>
-                  <div class="parcel-zone">Yopougon Niangon</div>
-                </div>
-                <div class="parcel-price">12 000 FCFA</div>
-              </div>
-              <div class="parcel-btns">
-                <button type="button" class="btn-state" data-state="delivered">✓ Livré</button>
-                <button type="button" class="btn-state active" data-state="pending">• En cours</button>
-                <button type="button" class="btn-state" data-state="cancelled">✕ Annulé</button>
-              </div>
-            </div>
+            <p class="demo-note">Cliquez sur un pack ou une Page ci-dessus : zéro carte Visa, budget maîtrisé à 100 %.</p>
           </div>
+        </div>
 
-          <p class="demo-note">Cliquez sur les statuts ci-dessus pour voir la caisse se mettre à jour instantanément.</p>
+        <!-- ONGLET 2 : LIVRAISONS & CAISSE -->
+        <div class="demo-panel" id="panel-delivery">
+          <div class="demo-card" aria-label="Simulation d'une tournée Vynko à Abidjan">
+            <div class="demo-top">
+              <div>
+                <div class="demo-title">Tournée du jour • Livreur Moussa</div>
+                <div class="demo-sub">Abidjan • 3 colis</div>
+              </div>
+              <span class="live-pill">
+                <span class="live-dot" aria-hidden="true"></span>
+                En direct
+              </span>
+            </div>
+
+            <div class="caisse-box" id="caisse-box">
+              <div class="caisse-label">Caisse à récupérer ce soir (FCFA)</div>
+              <div class="caisse-amount" id="caisse-amount">15 000 FCFA</div>
+              <div class="progress-meta">
+                <span id="caisse-count">1/3 colis livré</span>
+                <span id="caisse-percent">33 %</span>
+              </div>
+              <div class="progress-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="33" id="caisse-progress-bar">
+                <div class="progress-fill" id="caisse-progress-fill"></div>
+              </div>
+            </div>
+
+            <div class="parcel-list" id="parcel-list">
+              <!-- Colis 1 -->
+              <div class="parcel-item status-delivered" data-index="0">
+                <div class="parcel-head">
+                  <div>
+                    <div class="parcel-client">Awa K.</div>
+                    <div class="parcel-zone">Cocody Angré</div>
+                  </div>
+                  <div class="parcel-price">15 000 FCFA</div>
+                </div>
+                <div class="parcel-btns">
+                  <button type="button" class="btn-state active" data-state="delivered">✓ Livré</button>
+                  <button type="button" class="btn-state" data-state="pending">• En cours</button>
+                  <button type="button" class="btn-state" data-state="cancelled">✕ Annulé</button>
+                </div>
+              </div>
+
+              <!-- Colis 2 -->
+              <div class="parcel-item" data-index="1">
+                <div class="parcel-head">
+                  <div>
+                    <div class="parcel-client">Jean-Marc B.</div>
+                    <div class="parcel-zone">Marcory Zone 4</div>
+                  </div>
+                  <div class="parcel-price">22 500 FCFA</div>
+                </div>
+                <div class="parcel-btns">
+                  <button type="button" class="btn-state" data-state="delivered">✓ Livré</button>
+                  <button type="button" class="btn-state active" data-state="pending">• En cours</button>
+                  <button type="button" class="btn-state" data-state="cancelled">✕ Annulé</button>
+                </div>
+              </div>
+
+              <!-- Colis 3 -->
+              <div class="parcel-item" data-index="2">
+                <div class="parcel-head">
+                  <div>
+                    <div class="parcel-client">Fatou D.</div>
+                    <div class="parcel-zone">Yopougon Niangon</div>
+                  </div>
+                  <div class="parcel-price">12 000 FCFA</div>
+                </div>
+                <div class="parcel-btns">
+                  <button type="button" class="btn-state" data-state="delivered">✓ Livré</button>
+                  <button type="button" class="btn-state active" data-state="pending">• En cours</button>
+                  <button type="button" class="btn-state" data-state="cancelled">✕ Annulé</button>
+                </div>
+              </div>
+            </div>
+
+            <p class="demo-note">Cliquez sur les statuts ci-dessus pour voir la caisse se mettre à jour instantanément.</p>
+          </div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         4. COMMENT ÇA MARCHE EN 3 ÉTAPES
+         4. COMPARATIF : SIMPLE BOOST VS VRAIE CAMPAGNE META SUR VYNKO
          ===================================================================== -->
     <section class="section">
       <div class="container">
         <div class="section-head">
-          <div class="section-kicker">Simple &amp; rapide</div>
-          <h2>Comment ça marche en 3 étapes</h2>
+          <div class="section-kicker">Pourquoi Vynko convertit mieux</div>
+          <h2>Ne confondez plus un « Boost » et une vraie campagne Meta</h2>
+          <p>Arrêtez de brûler votre budget dans des likes ou de payer un prestataire à chaque publication.</p>
+        </div>
+
+        <div class="compare-grid">
+          <div class="compare-card bad">
+            <span class="compare-badge">✕ À éviter</span>
+            <h3>Bouton « Booster » ou prestataire cher</h3>
+            <ul class="compare-list">
+              <li><span>✕</span><span>Optimisé pour ramener des likes et des curieux plutôt que des acheteurs</span></li>
+              <li><span>✕</span><span>Exige une carte bancaire Visa/Mastercard internationale qui bloque souvent</span></li>
+              <li><span>✕</span><span>Frais d'agence élevés ou attente interminable pour lancer un simple produit</span></li>
+            </ul>
+          </div>
+
+          <div class="compare-card good">
+            <span class="compare-badge">✓ Moteur Vynko Ads</span>
+            <h3>Vraie campagne Meta en autonomie (2 min)</h3>
+            <ul class="compare-list">
+              <li><span>✓</span><span>Ciblage acheteurs sur Facebook & Instagram → clic direct vers votre <strong>WhatsApp</strong></span></li>
+              <li><span>✓</span><span>Recharge Wallet par <strong>Wave ou Orange Money</strong> dès 5 000 FCFA (zéro carte bancaire)</span></li>
+              <li><span>✓</span><span><strong>Studio IA intégré</strong> : habille votre photo, gère vos vidéos Reels, rédige le texte et règle l'audience</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         5. COMMENT ÇA MARCHE EN 3 ÉTAPES (PUB → WHATSAPP → LIVRAISON)
+         ===================================================================== -->
+    <section class="section section-white">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">De la pub à l'encaissement</div>
+          <h2>Tout votre business dans 1 seule application</h2>
         </div>
 
         <div class="grid-3">
           <div class="step-card">
             <div class="step-num">1</div>
-            <h3>Créez votre tournée (30 sec)</h3>
-            <p>Saisissez vos commandes du jour et les montants à encaisser directement depuis votre téléphone.</p>
+            <h3>Créez votre pub Meta avec l'IA (2 min)</h3>
+            <p>Importez une photo ou une vidéo Reels, rechargez par Wave/OM dès 5 000 F et lancez sur Vynko Deals ou sur votre propre Page Facebook.</p>
           </div>
 
           <div class="step-card">
             <div class="step-num">2</div>
-            <h3>Envoyez 1 lien WhatsApp au livreur</h3>
-            <p>Il ouvre la liste sur son téléphone sans rien télécharger ni créer de compte.</p>
+            <h3>Recevez les commandes & envoyez le lien livreur</h3>
+            <p>Les clients vous écrivent directement sur WhatsApp. Créez votre tournée en 30 secondes et envoyez 1 lien WhatsApp à votre livreur (zéro appli à installer).</p>
           </div>
 
           <div class="step-card">
             <div class="step-num">3</div>
-            <h3>Caisse exacte le soir</h3>
-            <p>Dès qu'il clique « Livré », votre caisse se met à jour en temps réel. Fini les calculs sur papier et les écarts.</p>
+            <h3>Suivez vos clics et votre caisse exacte</h3>
+            <p>Consultez vos clics WhatsApp en temps réel et récupérez votre caisse calculée au franc près le soir. Fini les calculs sur papier et les écarts.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         5. ENCART ANTI-CONFUSION
+         6. TARIFS TRANSPARENTS : ABONNEMENT VS WALLET PUB
+         ===================================================================== -->
+    <section class="section" id="tarifs">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-kicker">100 % transparent</div>
+          <h2>Deux choses simples : l'outil et votre budget pub</h2>
+          <p>Tout se règle simplement par Wave ou Orange Money, sans engagement caché.</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="price-card featured">
+            <div class="price-kicker">1. Accès à l'application Vynko</div>
+            <h3>Abonnement Tout-en-un</h3>
+            <div class="price-big">7 jours gratuits <small>sans carte bancaire</small></div>
+            <p class="price-desc">Accès complet au Studio Pub IA, au suivi de vos livreurs et au calcul automatique de caisse.</p>
+            <ul class="price-points">
+              <li>✓ Offre Découverte : 10 000 FCFA / 3 mois (soit 3 333 F/mois)</li>
+              <li>✓ Pass Annuel : 60 000 FCFA / 12 mois (tarif bloqué -50 % + support VIP)</li>
+              <li>✓ Paiement rapide par Wave ou Orange Money</li>
+            </ul>
+          </div>
+
+          <div class="price-card">
+            <div class="price-kicker">2. Votre budget publicitaire</div>
+            <h3>Wallet Pub flexible</h3>
+            <div class="price-big">Dès 5 000 FCFA <small>à la carte</small></div>
+            <p class="price-desc">Vous rechargez uniquement quand vous voulez lancer une campagne Meta (Facebook & Instagram).</p>
+            <ul class="price-points">
+              <li>✓ Packs simples : 5 000 F (2 j), 10 000 F (3 j) ou 20 000 F (5 j)</li>
+              <li>✓ Aucun dépassement possible : budget plafonné à l'avance</li>
+              <li>✓ Budget non dépensé ou refusé recrédité automatiquement sur votre Wallet</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         7. ENCART ANTI-CONFUSION
          ===================================================================== -->
     <section class="section section-white">
       <div class="container">
@@ -1027,7 +1640,7 @@
               </svg>
               <span>OUI — C'est fait pour vous si :</span>
             </div>
-            <p>Vous avez une <strong>boutique en ligne</strong> (WhatsApp, Facebook, Instagram, TikTok) et vous travaillez déjà avec <strong>vos propres livreurs</strong> indépendants.</p>
+            <p>Vous avez une <strong>boutique en ligne</strong> (WhatsApp, Facebook, Instagram, TikTok) et vous voulez <strong>vendre plus avec de vraies campagnes Meta par Wave</strong> tout en gérant <strong>vos propres livreurs</strong> et votre caisse sans erreur.</p>
           </div>
 
           <div class="clarify-box no">
@@ -1039,14 +1652,14 @@
               </svg>
               <span>NON — Ce n'est pas pour vous si :</span>
             </div>
-            <p>Vous cherchez un coursier pour livrer un colis. <strong>Vynko n'est pas une agence de livraison</strong> et ne fournit pas de livreurs.</p>
+            <p>Vous cherchez un coursier pour livrer un colis ponctuel. <strong>Vynko n'est pas une agence de livraison</strong> et ne fournit pas de livreurs.</p>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =====================================================================
-         6. FAQ COURTE EN ACCORDÉON
+         8. FAQ COURTE EN ACCORDÉON
          ===================================================================== -->
     <section class="section" id="faq">
       <div class="container">
@@ -1058,11 +1671,41 @@
         <div class="faq-list">
           <details class="faq-item" open>
             <summary>
+              <span>Ai-je besoin d'une carte bancaire pour lancer des pubs Meta ?</span>
+              <svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              Non, aucune carte Visa ou Mastercard n'est nécessaire. Vous rechargez votre Wallet Pub dans Vynko par <strong>Wave ou Orange Money</strong> dès 5 000 FCFA, et Vynko s'occupe de la diffusion officielle sur Facebook et Instagram.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Ma pub tourne sur Vynko Deals ou sur ma propre Page Facebook ?</span>
+              <svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              Vous avez le choix ! Vous pouvez lancer <strong>immédiatement</strong> via notre Page vitrine vérifiée <strong>Vynko Deals</strong> (zéro attente, les acheteurs cliquent et arrivent directement sur votre WhatsApp), ou relier <strong>votre propre Page Facebook</strong> en acceptant une simple notification officielle — sans jamais donner votre mot de passe.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
               <span>Mon livreur doit-il installer une application ?</span>
               <svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </summary>
             <div class="faq-content">
-              Non, rien à télécharger ni à installer. Vous lui envoyez un simple lien sur WhatsApp : il l'ouvre dans son navigateur et valide chaque colis en un clic.
+              Non, rien à télécharger ni à installer. Vous lui envoyez un simple lien sur WhatsApp : il l'ouvre dans son navigateur et valide chaque colis en un clic. Votre caisse se met à jour automatiquement.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>
+              <span>Quelle est la différence entre l'Abonnement Vynko et le Wallet Pub ?</span>
+              <svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+            </summary>
+            <div class="faq-content">
+              L'<strong>Abonnement Vynko</strong> (7 jours gratuits, puis dès 10 000 FCFA pour 3 mois) vous donne accès à toute l'application (Studio IA + suivi livraisons + caisse). Le <strong>Wallet Pub</strong> est votre budget 100 % libre (dès 5 000 FCFA) qui sert à diffuser vos annonces sur Meta. Si une pub échoue ou ne dépense pas tout, la différence revient automatiquement sur votre Wallet.
             </div>
           </details>
 
@@ -1072,17 +1715,7 @@
               <svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
             </summary>
             <div class="faq-content">
-              Non. Vynko est un logiciel web de gestion qui aide les commerçants en ligne à organiser les tournées de leurs propres livreurs et à vérifier leur caisse du soir sans erreur.
-            </div>
-          </details>
-
-          <details class="faq-item">
-            <summary>
-              <span>Combien ça coûte après les 7 jours gratuits ?</span>
-              <svg class="faq-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
-            </summary>
-            <div class="faq-content">
-              Vous testez gratuitement pendant 7 jours sans carte bancaire (10 jours avec un code partenaire). Ensuite, vous pouvez continuer avec le Pack Fondateur à 10 000 FCFA pour 3 mois, payable simplement par Wave ou Orange Money.
+              Non. Vynko est un logiciel tout-en-un qui vous permet de vendre plus grâce aux publicités Meta et d'organiser les tournées de vos propres livreurs avec une caisse fiable au franc près.
             </div>
           </details>
         </div>
@@ -1090,12 +1723,12 @@
     </section>
 
     <!-- =====================================================================
-         7. BANDEAU CTA FINAL + WHATSAPP DE SECOURS
+         9. BANDEAU CTA FINAL + WHATSAPP DE SECOURS
          ===================================================================== -->
     <section class="final-cta">
       <div class="container">
-        <h2>Reprenez le contrôle de vos livraisons dès aujourd'hui</h2>
-        <p>Testez Vynko sur votre prochaine tournée. Zéro appli pour vos livreurs, caisse exacte chaque soir.</p>
+        <h2>Vendez plus sur Meta et maîtrisez votre caisse dès aujourd'hui</h2>
+        <p>Testez Vynko gratuitement pendant 7 jours : Studio Pub IA par Wave/OM et suivi livraisons sans appli livreur.</p>
         <div class="cta-stack">
           <a href="https://vynko.africa" class="btn-white js-app-cta">
             <span>Essayer gratuitement (7 jours)</span>
@@ -1118,11 +1751,11 @@
   </main>
 
   <!-- =======================================================================
-       8. FOOTER PROPRE
+       10. FOOTER PROPRE
        ======================================================================= -->
   <footer class="footer">
     <div class="container footer-inner">
-      <p><strong>Vynko.africa</strong> — Logiciel de gestion des livraisons &amp; encaissements (pas une agence de livraison)</p>
+      <p><strong>Vynko.africa</strong> — Pubs Meta & Logistique : l'application tout-en-un des e-commerçants (pas une agence de livraison)</p>
       <a href="https://wa.me/2250502181803" class="footer-link js-wa-link" target="_blank" rel="noopener noreferrer">
         Support WhatsApp : +225 05 02 18 18 03
       </a>
@@ -1130,7 +1763,7 @@
   </footer>
 
   <!-- =======================================================================
-       SCRIPT JS AUTONOME — UTM, META PIXEL, WHATSAPP & MINI-DÉMO
+       SCRIPT JS AUTONOME — UTM, META PIXEL, WHATSAPP & DOUBLE MINI-DÉMO
        ======================================================================= -->
   <script>
     const APP_URL = 'https://vynko.africa';
@@ -1161,7 +1794,7 @@
       // 2. Liens WhatsApp avec message pré-rempli + événement Meta Contact
       try {
         const waText = encodeURIComponent(
-          "Bonjour, j'ai une boutique en ligne et j'ai une question avant de tester Vynko."
+          "Bonjour, j'ai une boutique en ligne et j'ai une question sur Vynko (Pubs Meta & Livraisons)."
         );
         const waUrl = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + waText;
 
@@ -1177,7 +1810,71 @@
         console.error('Erreur configuration WhatsApp:', err);
       }
 
-      // 3. Mini-démo interactive (3 colis Abidjan + caisse en direct + barre de progression)
+      // 3. Onglets de la mini-démo (Pubs Meta / Livraisons)
+      try {
+        const tabBtns = document.querySelectorAll('.demo-tab-btn');
+        const panelAds = document.getElementById('panel-ads');
+        const panelDelivery = document.getElementById('panel-delivery');
+
+        tabBtns.forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            const target = btn.getAttribute('data-tab');
+            tabBtns.forEach(function (b) {
+              const isActive = b === btn;
+              b.classList.toggle('active', isActive);
+              b.setAttribute('aria-selected', String(isActive));
+            });
+            if (panelAds) panelAds.classList.toggle('active', target === 'ads');
+            if (panelDelivery) panelDelivery.classList.toggle('active', target === 'delivery');
+          });
+        });
+      } catch (err) {
+        console.error('Erreur onglets démo:', err);
+      }
+
+      // 4. Mini-démo Onglet 1 : Simulateur Studio Pub Meta
+      try {
+        const packsWrap = document.getElementById('ad-packs');
+        const pageWrap = document.getElementById('page-switch');
+        const mockPackInfo = document.getElementById('mock-pack-info');
+        const mockReach = document.getElementById('mock-reach');
+        const mockPageName = document.getElementById('mock-page-name');
+        const mockAvatar = document.getElementById('mock-avatar');
+        const mockPageNote = document.getElementById('mock-page-note');
+
+        if (packsWrap) {
+          packsWrap.addEventListener('click', function (e) {
+            const btn = e.target.closest('.ad-pack-btn');
+            if (!btn) return;
+            packsWrap.querySelectorAll('.ad-pack-btn').forEach(function (b) {
+              b.classList.toggle('active', b === btn);
+            });
+            if (mockPackInfo) {
+              mockPackInfo.textContent = 'Pack ' + btn.getAttribute('data-budget') + ' • ' + btn.getAttribute('data-days');
+            }
+            if (mockReach) {
+              mockReach.textContent = 'Portée estimée : ' + btn.getAttribute('data-reach');
+            }
+          });
+        }
+
+        if (pageWrap) {
+          pageWrap.addEventListener('click', function (e) {
+            const btn = e.target.closest('.page-opt-btn');
+            if (!btn) return;
+            pageWrap.querySelectorAll('.page-opt-btn').forEach(function (b) {
+              b.classList.toggle('active', b === btn);
+            });
+            if (mockPageName) mockPageName.textContent = btn.getAttribute('data-page-name');
+            if (mockAvatar) mockAvatar.textContent = btn.getAttribute('data-page-initials');
+            if (mockPageNote) mockPageNote.textContent = btn.getAttribute('data-page-note');
+          });
+        }
+      } catch (err) {
+        console.error('Erreur démo pub:', err);
+      }
+
+      // 5. Mini-démo Onglet 2 : 3 colis Abidjan + caisse en direct + barre de progression
       try {
         const parcels = [
           { client: 'Awa K.', zone: 'Cocody Angré', amount: 15000, status: 'delivered' },
@@ -1250,7 +1947,7 @@
           });
         }
       } catch (err) {
-        console.error('Erreur mini-démo:', err);
+        console.error('Erreur mini-démo livraisons:', err);
       }
     })();
   </script>
